@@ -1,0 +1,10 @@
+.env
+.env.*
+*.pem
+*.key
+*.dump
+*.backup
+*.sqlite*
+credentials.json
+.DS_Store
+Thumbs.db
