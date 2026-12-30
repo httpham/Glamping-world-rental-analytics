@@ -39,12 +39,11 @@ See [business analysis summary](reports/Business_Analysis.md) for assumptions an
 
 ### Database Design
 
+### Database Design
+
 | Document | Description |
 |---|---|
 | [Entity Relationship Diagram (ERD)](database-design/ERD.png) | Corrected relational database architecture |
-| [Data Dictionary](database-design/Data_Dictionary.md) | Table structures, attributes and data types |
-| [Business Rules](database-design/Business_Rules.md) | Database requirements and validation rules |
-
 ### Original SQL Scripts
 
 | SQL Script | Description |
