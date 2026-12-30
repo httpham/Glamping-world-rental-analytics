@@ -35,7 +35,52 @@ See [business analysis summary](reports/Business_Analysis.md) for assumptions an
 - Developed and refined the ERD for the group project, comparing relationships and cardinalities with the source database and business rules.
 - Reviewed the database design and implementation limitations.
 - Presented the MVP's operational readiness, future improvements, data ownership and permissions.
+## Project Documentation
 
+### Database Design
+
+| Document | Description |
+|---|---|
+| [Entity Relationship Diagram (ERD)](database-design/ERD.png) | Corrected relational database architecture |
+| [Data Dictionary](database-design/Data_Dictionary.md) | Table structures, attributes and data types |
+| [Business Rules](database-design/Business_Rules.md) | Database requirements and validation rules |
+
+### Original SQL Scripts
+
+| SQL Script | Description |
+|---|---|
+| [Create Tables](sql/original/01_create_tables.sql) | Three relational tables and 19 constraints |
+| [Create Views](sql/original/02_create_views.sql) | Booking and operational status views |
+| [Sample Data](sql/original/03_sample_data.sql) | Synthetic test records |
+| [Availability Query](sql/original/04a_availability.sql) | Identify available rental units |
+| [Constraint Validation](sql/original/04b_rejected_reason.sql) | Demonstrate rejection of invalid data |
+| [Double Booking Test](sql/original/04c_double_booking.sql) | Identify current database limitations |
+| [Business Analytics](sql/original/05_business_analytics.sql) | Ten SQL queries supporting fleet and pricing decisions |
+
+### Standalone Portfolio Demo
+
+| SQL Script | Description |
+|---|---|
+| [Mock Source Tables](sql/portfolio_demo/00_mock_source.sql) | Create a synthetic source database |
+| [Create Tables](sql/portfolio_demo/01_create_tables.sql) | Establish the rental database structure |
+| [Create Views](sql/portfolio_demo/02_create_views.sql) | Calculate rental statuses |
+| [Sample Data](sql/portfolio_demo/03_sample_data.sql) | Populate synthetic records |
+| [Availability Test](sql/portfolio_demo/04a_availability.sql) | Check equipment availability |
+| [Constraint Test](sql/portfolio_demo/04b_rejected_reason.sql) | Test data validation |
+| [Double Booking Test](sql/portfolio_demo/04c_double_booking.sql) | Demonstrate overlapping reservations |
+| [Data Verification](sql/portfolio_demo/06_verify.sql) | Check record counts and data consistency |
+
+### Business Analysis & Presentation
+
+| Document | Description |
+|---|---|
+| [Business Analysis Report](reports/Business_Analysis.md) | Key findings, calculations, assumptions and recommendations |
+| [Presentation Summary](reports/Presentation_Summary.md) | Executive-level project overview |
+
+### Additional Documentation
+
+- [SQL Setup and Execution Instructions](sql/README.md)
+- [Project Sources and Limitations](SOURCES.md)
 This is a five-person team project, not individual authorship of all SQL. Claude and ChatGPT assisted with development, documentation and review; the submitted reports describe team approval/review and note pending verification of certain items.
 
 ## Repository guide
