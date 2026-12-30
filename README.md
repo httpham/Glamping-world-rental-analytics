@@ -13,7 +13,7 @@ The source database contains 108,399 rental order lines, but does not identify i
 - Three demonstrations: identify free units, reject an invalid maintenance reason, expose a double-booking gap.
 - Ten read-only business analysis queries using the course dataset.
 
-![Corrected logical entity relationship diagram](database-design/ERD.png)
+![Corrected logical entity relationship diagram](database_design/ERD.png)
 
 ## Reported findings
 
@@ -39,11 +39,12 @@ See [business analysis summary](reports/Business_Analysis.md) for assumptions an
 
 ### Database Design
 
-### Database Design
-
 | Document | Description |
 |---|---|
-| [Entity Relationship Diagram (ERD)](database-design/ERD.png) | Corrected relational database architecture |
+| [Entity Relationship Diagram (ERD)](database_design/ERD.png) | Corrected relational database architecture |
+| [Data Dictionary](database_design/Data_Dictionary.md) | Table structures, attributes and data types |
+| [Business Rules](database_design/Business_Rules.md) | Database requirements and validation rules |
+
 ### Original SQL Scripts
 
 | SQL Script | Description |
